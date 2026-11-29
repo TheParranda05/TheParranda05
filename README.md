@@ -1,50 +1,43 @@
-# Hi, I'm Johan Nicolás Parra Chavarro
+# Hola, soy Johan Nicolás Parra Chavarro
 
-**Systems Engineering student · Web & mobile development · Bogotá, Colombia**
+Soy de Bogotá y estudio Ingeniería de Sistemas en UNIMINUTO. Estoy en sexto semestre, próximo a iniciar séptimo. Aquí comparto mis proyectos y lo que voy aprendiendo en desarrollo web y aplicaciones móviles.
 
-I build project-based software with React, Node.js and MySQL, including Android apps with Capacitor. I'm in my sixth semester of Systems Engineering at UNIMINUTO and looking for a **full-time junior opportunity** in software development, systems or technical support.
+**Idiomas:** español nativo e inglés B2.
 
-**Languages:** Spanish (native) · English (B2)  
-**Interests:** mobile applications, useful business tools and international teams.
+## Mis proyectos
 
-## Selected projects
+| Proyecto | Qué hace |
+| --- | --- |
+| [PaintOps](https://github.com/TheParranda05/PaintOps) | Aplicación web y Android para organizar equipos, partidas y reservas de paintball. Usa React, Express, MySQL y Capacitor. |
+| [CantantesApp](https://github.com/TheParranda05/CantantesApp) | Agenda de eventos para artistas y organizadores. Por ahora, el repositorio contiene la presentación del proyecto. |
+| [Red RGH](https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH) | Proyecto de clase con cinco nodos MultiChain y dos wallets para enviar RGH. Hecho con Python y JavaScript, con apoyo de IA. |
 
-| Project | What it does | My work |
-| --- | --- | --- |
-| [**PaintOps**](https://github.com/TheParranda05/PaintOps) | Web and Android application for paintball users, teams, matches and reservations. | Project development using React, Express, MySQL and Capacitor. |
-| [**CantantesApp**](https://github.com/TheParranda05/CantantesApp) | Shared event agenda: artists consult upcoming events while the organizing team manages the schedule. | Mobile application development for artists and organizers. |
-| [**Red RGH**](https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH) | Private blockchain with five nodes and two wallets for sending RGH. | Class project using MultiChain, Python and JavaScript, with AI assistance. |
+## Tecnologías que he usado
 
-My development experience comes from projects. I am looking to bring that experience into a professional team and keep improving through feedback and collaboration.
+- React, JavaScript, HTML y CSS.
+- Node.js, Express y MySQL.
+- Capacitor para llevar aplicaciones web a Android.
+- Python y conocimientos de C++.
 
-## Technologies used in my projects
+Mi experiencia en programación viene de proyectos académicos y personales. Busco mi primera oportunidad formal en desarrollo, sistemas o soporte técnico, con un horario compatible con mis clases.
 
-- **Frontend:** React, JavaScript, HTML and CSS
-- **Backend & data:** Node.js, Express and MySQL
-- **Mobile:** Android with Capacitor
-- **Additional learning:** Python and C++; certified SENA courses in C++ I and II
+## Formación
 
-## Education & training
+- **Ingeniería de Sistemas — UNIMINUTO:** en curso.
+- **Técnico en Asistencia Administrativa — SENA:** 2022–2023.
+- **C++ I y II — SENA:** cursos de 40 horas cada uno, 2025.
 
-- **Systems Engineering — UNIMINUTO:** in progress, sixth semester
-- **Administrative Assistance Technician — SENA:** 2022–2023
-- **C++ I and II — SENA:** 40 hours each, 2025
+También tengo experiencia en atención al cliente, logística e inventarios.
 
-My background in customer service, logistics and inventory complements my technical training.
+## Contacto
 
-## Let's connect
-
-[LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/)
-
-Open to full-time junior opportunities, including remote and international teams.
-
----
+Puedes encontrarme en [LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/).
 
 <details>
-<summary><strong>Sobre mí · Español</strong></summary>
+<summary>English summary</summary>
 
-Soy estudiante de Ingeniería de Sistemas en UNIMINUTO, actualmente en sexto semestre y próximo a iniciar séptimo. He desarrollado proyectos web y móviles como **PaintOps** y **CantantesApp**, además de código para un proyecto de blockchain con apoyo de inteligencia artificial.
+I'm a Systems Engineering student in Bogotá, Colombia. I build web and mobile projects with React, Node.js, MySQL and Capacitor, and I'm learning Python and blockchain. Spanish is my native language; my English level is B2.
 
-Busco una oportunidad junior de tiempo completo en desarrollo, sistemas o soporte técnico. Tengo inglés B2 y me interesa colaborar con equipos internacionales. Mi formación técnica se complementa con un título de Técnico en Asistencia Administrativa y cursos certificados de C++ del SENA.
+My programming experience comes from academic and personal projects. I'm looking for my first formal role in development, systems or technical support, with a schedule compatible with my university classes.
 
 </details>
