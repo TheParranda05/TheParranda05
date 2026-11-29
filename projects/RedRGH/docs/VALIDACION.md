@@ -1,25 +1,24 @@
-# Validación de la edición de portafolio
+# Pruebas realizadas
 
-Fecha: 28 de noviembre de 2026.
+Revisión del 28 de noviembre de 2026:
 
-- Python 3.9: **21 pruebas aprobadas**, incluyendo cinco de API con TestClient.
-- Node.js: **3 pruebas aprobadas** sobre confirmación e importes de la interfaz.
-- Descarga de MultiChain 2.3.3 desde el proveedor: checksum coincidente.
-- El workflow de CI ejecuta Python 3.9/3.12 y Node 22; su resultado remoto solo se
-  conocerá cuando se ejecute en GitHub.
+| Prueba | Resultado |
+| --- | --- |
+| Servicio, CLI y API con Python 3.9 | 21 aprobadas |
+| Confirmación del envío en JavaScript | 3 aprobadas |
+| Descarga oficial de MultiChain 2.3.3 | SHA-256 correcto |
 
-Las capturas de `docs/img/wallet-*.png` pertenecen a la ejecución original del 19/11/2026.
-No se presentan como una nueva prueba de integración. En esta revisión no se reinició
-la red Docker existente ni se ejecutaron transferencias en ella.
+Se corrigieron estos casos:
 
-## Cambios comprobados
+- Cantidades como `NaN` e infinito provocaban errores internos.
+- La CLI podía redondear una cantidad antes de validarla.
+- Una cantidad muy grande podía fallar antes de comprobar el saldo.
+- Era posible cambiar el formulario después de revisar el envío.
 
-1. Los valores no finitos devuelven errores de validación, en lugar de excepciones Decimal.
-2. La CLI preserva el texto del importe y la API utiliza Decimal para validarlo.
-3. El servicio comprueba saldo antes de convertir cantidades muy grandes a enteros.
-4. El frontend invalida la confirmación si se modifica el formulario y envía una copia
-   de los valores revisados.
-5. La descarga comprueba SHA-256 y utiliza un archivo temporal antes de aceptar el binario.
-6. `make up` reconstruye la wallet para incorporar cambios locales.
+Las pruebas usan un nodo simulado. No se volvió a ejecutar la red completa de Docker
+para esta revisión. Las capturas son de la ejecución original del 19/11/2026.
 
-Reproducción y dependencias: consulta la sección de pruebas del README.
+Hay un workflow de GitHub Actions para Python 3.9/3.12 y Node 22. Los resultados de la
+tabla son locales; no se ha confirmado una ejecución remota.
+
+Los comandos para repetir las pruebas están en el [README](../README.md).

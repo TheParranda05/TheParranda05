@@ -13,7 +13,7 @@ I build project-based software with React, Node.js and MySQL, including Android 
 | --- | --- | --- |
 | [**PaintOps**](https://github.com/TheParranda05/PaintOps) | Web and Android application for paintball users, teams, matches and reservations. | Project development using React, Express, MySQL and Capacitor. |
 | [**CantantesApp**](https://github.com/TheParranda05/CantantesApp) | Shared event agenda: artists consult upcoming events while the organizing team manages the schedule. | Mobile application development for artists and organizers. |
-| [**Red RGH · Blockchain**](https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH) | Permissioned MultiChain network: 5 nodes, 2 wallets, web UI, REST API and CLI. | Academic project developed with AI assistance; Python/JavaScript validation and 24 local tests. |
+| [**Red RGH**](https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH) | Private blockchain with five nodes and two wallets for sending RGH. | Class project using MultiChain, Python and JavaScript, with AI assistance. |
 
 My development experience comes from projects. I am looking to bring that experience into a professional team and keep improving through feedback and collaboration.
 
