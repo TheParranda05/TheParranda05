@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Secretos y estado local
+infra/.env
+runtime/
+.scratch/
+
+# Docker / artefactos
+*.tar.gz
+.DS_Store
+
+# Evidencias pesadas generadas
+evidence/*.log
+
+# Herramientas locales de generación
+.chrome/
+docs/.pylibs/
+
+# Never publish wallets, credentials or generated reports
+.env
+.env.*
+!.env.example
+*.dat
+*.key
+*.pem
+.venv/
+*.zip
+evidence/
+factory/evidence/
+docs/memoria.*

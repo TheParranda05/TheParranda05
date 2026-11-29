@@ -1,0 +1,254 @@
+name: rgh
+
+# Red RGH: 5 nodos de consenso MultiChain + 2 wallets externas con software propio.
+# node1 es semilla, administrador y minero. node2..node5 son mineros.
+# wallet-alice y wallet-bob son nodos-wallet sin minería, con datadir y claves
+# propias, y ejecutan la API/UI del software de wallet RGH.
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+x-common-env: &common-env
+  CHAIN_NAME: rghchain
+  RPC_USER: ${RPC_USER:-rghrpc}
+  TZ: America/Bogota
+
+services:
+  node1:
+    image: rgh/multichain:2.3.3
+    platform: linux/amd64
+    container_name: rgh-node1
+    hostname: node1
+    restart: unless-stopped
+    stop_grace_period: 25s
+    logging: *default-logging
+    environment:
+      <<: *common-env
+      SERVICE_NAME: node1
+      ROLE: seed
+      RPC_PASSWORD: ${NODE1_RPC_PASSWORD:?falta NODE1_RPC_PASSWORD (ejecute make secrets)}
+      CHAIN_DESCRIPTION: "Red RGH - 5 nodos permissionados, token RGH 1.000.000"
+      TARGET_BLOCK_TIME: "5"
+      MINING_DIVERSITY: "0.4"
+      MINING_TURNOVER: "0.2"
+      SETUP_FIRST_BLOCKS: "120"
+    volumes:
+      - node1-data:/data
+      - ../scripts:/scripts:ro
+      - ../runtime/bootstrap:/bootstrap
+    ports:
+      - "127.0.0.1:18570:8570"
+      - "127.0.0.1:19571:8571"
+    entrypoint: ["/bin/bash", "/scripts/node-entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "multichain-cli rghchain -datadir=/data getinfo >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 8s
+      retries: 18
+      start_period: 45s
+
+  node2:
+    image: rgh/multichain:2.3.3
+    platform: linux/amd64
+    container_name: rgh-node2
+    hostname: node2
+    restart: unless-stopped
+    stop_grace_period: 25s
+    logging: *default-logging
+    depends_on:
+      node1:
+        condition: service_healthy
+    environment:
+      <<: *common-env
+      SERVICE_NAME: node2
+      ROLE: node
+      RPC_PASSWORD: ${NODE2_RPC_PASSWORD:?falta NODE2_RPC_PASSWORD}
+    volumes:
+      - node2-data:/data
+      - ../scripts:/scripts:ro
+      - ../runtime/bootstrap:/bootstrap
+    ports:
+      - "127.0.0.1:18571:8570"
+    entrypoint: ["/bin/bash", "/scripts/node-entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "multichain-cli rghchain -datadir=/data getinfo >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 8s
+      retries: 30
+      start_period: 60s
+
+  node3:
+    image: rgh/multichain:2.3.3
+    platform: linux/amd64
+    container_name: rgh-node3
+    hostname: node3
+    restart: unless-stopped
+    stop_grace_period: 25s
+    logging: *default-logging
+    depends_on:
+      node1:
+        condition: service_healthy
+    environment:
+      <<: *common-env
+      SERVICE_NAME: node3
+      ROLE: node
+      RPC_PASSWORD: ${NODE3_RPC_PASSWORD:?falta NODE3_RPC_PASSWORD}
+    volumes:
+      - node3-data:/data
+      - ../scripts:/scripts:ro
+      - ../runtime/bootstrap:/bootstrap
+    ports:
+      - "127.0.0.1:18572:8570"
+    entrypoint: ["/bin/bash", "/scripts/node-entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "multichain-cli rghchain -datadir=/data getinfo >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 8s
+      retries: 30
+      start_period: 60s
+
+  node4:
+    image: rgh/multichain:2.3.3
+    platform: linux/amd64
+    container_name: rgh-node4
+    hostname: node4
+    restart: unless-stopped
+    stop_grace_period: 25s
+    logging: *default-logging
+    depends_on:
+      node1:
+        condition: service_healthy
+    environment:
+      <<: *common-env
+      SERVICE_NAME: node4
+      ROLE: node
+      RPC_PASSWORD: ${NODE4_RPC_PASSWORD:?falta NODE4_RPC_PASSWORD}
+    volumes:
+      - node4-data:/data
+      - ../scripts:/scripts:ro
+      - ../runtime/bootstrap:/bootstrap
+    ports:
+      - "127.0.0.1:18573:8570"
+    entrypoint: ["/bin/bash", "/scripts/node-entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "multichain-cli rghchain -datadir=/data getinfo >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 8s
+      retries: 30
+      start_period: 60s
+
+  node5:
+    image: rgh/multichain:2.3.3
+    platform: linux/amd64
+    container_name: rgh-node5
+    hostname: node5
+    restart: unless-stopped
+    stop_grace_period: 25s
+    logging: *default-logging
+    depends_on:
+      node1:
+        condition: service_healthy
+    environment:
+      <<: *common-env
+      SERVICE_NAME: node5
+      ROLE: node
+      RPC_PASSWORD: ${NODE5_RPC_PASSWORD:?falta NODE5_RPC_PASSWORD}
+    volumes:
+      - node5-data:/data
+      - ../scripts:/scripts:ro
+      - ../runtime/bootstrap:/bootstrap
+    ports:
+      - "127.0.0.1:18574:8570"
+    entrypoint: ["/bin/bash", "/scripts/node-entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "multichain-cli rghchain -datadir=/data getinfo >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 8s
+      retries: 30
+      start_period: 60s
+
+  wallet-alice:
+    image: rgh/wallet:1.0.0
+    platform: linux/amd64
+    container_name: rgh-wallet-alice
+    hostname: wallet-alice
+    restart: unless-stopped
+    stop_grace_period: 25s
+    logging: *default-logging
+    depends_on:
+      node1:
+        condition: service_healthy
+    environment:
+      <<: *common-env
+      SERVICE_NAME: wallet-alice
+      ROLE: wallet
+      WALLET_ID: alice
+      WALLET_NAME: "Alice"
+      WALLET_ACCENT: "#7C5CFF"
+      RPC_PASSWORD: ${ALICE_RPC_PASSWORD:?falta ALICE_RPC_PASSWORD}
+      BACKUP_TOKEN: ${ALICE_BACKUP_TOKEN:?falta ALICE_BACKUP_TOKEN}
+      ASSET_NAME: RGH
+      RPC_PORT: "8570"
+    volumes:
+      - alice-data:/data
+      - ../scripts:/scripts:ro
+      - ../runtime/bootstrap:/bootstrap
+    ports:
+      - "127.0.0.1:18580:8570"
+      - "127.0.0.1:8091:8080"
+    entrypoint: ["/bin/bash", "/scripts/wallet-entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8080/healthz >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 5s
+      retries: 24
+      start_period: 60s
+
+  wallet-bob:
+    image: rgh/wallet:1.0.0
+    platform: linux/amd64
+    container_name: rgh-wallet-bob
+    hostname: wallet-bob
+    restart: unless-stopped
+    stop_grace_period: 25s
+    logging: *default-logging
+    depends_on:
+      node1:
+        condition: service_healthy
+    environment:
+      <<: *common-env
+      SERVICE_NAME: wallet-bob
+      ROLE: wallet
+      WALLET_ID: bob
+      WALLET_NAME: "Bob"
+      WALLET_ACCENT: "#19C3A6"
+      RPC_PASSWORD: ${BOB_RPC_PASSWORD:?falta BOB_RPC_PASSWORD}
+      BACKUP_TOKEN: ${BOB_BACKUP_TOKEN:?falta BOB_BACKUP_TOKEN}
+      ASSET_NAME: RGH
+      RPC_PORT: "8570"
+    volumes:
+      - bob-data:/data
+      - ../scripts:/scripts:ro
+      - ../runtime/bootstrap:/bootstrap
+    ports:
+      - "127.0.0.1:18581:8570"
+      - "127.0.0.1:8092:8080"
+    entrypoint: ["/bin/bash", "/scripts/wallet-entrypoint.sh"]
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8080/healthz >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 5s
+      retries: 24
+      start_period: 60s
+
+volumes:
+  node1-data:
+  node2-data:
+  node3-data:
+  node4-data:
+  node5-data:
+  alice-data:
+  bob-data:

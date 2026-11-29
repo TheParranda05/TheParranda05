@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>RGH Wallet</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body data-wallet="wallet">
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">R</div>
+      <div class="brand-text">
+        <strong>RGH Wallet</strong>
+        <span>Red permissionada · MultiChain 2.3.3</span>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="network-pill"><span class="dot" id="net-dot"></span><span id="net-name">rghchain</span></span>
+      <span class="wallet-pill" id="wallet-pill">Wallet</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card balance-card">
+      <div class="card-head">
+        <span>Saldo disponible</span>
+        <span class="asset-tag">RGH</span>
+      </div>
+      <div class="balance"><span id="balance">—</span><span class="unit">RGH</span></div>
+      <div class="address-row">
+        <code id="address">cargando…</code>
+        <button class="icon-btn" id="copy-address" title="Copiar dirección" aria-label="Copiar dirección">⧉</button>
+        <button class="btn ghost small" id="show-qr">Recibir</button>
+      </div>
+      <div class="stats">
+        <div><span>Bloque</span><strong id="height">—</strong></div>
+        <div><span>Pares</span><strong id="peers">—</strong></div>
+        <div><span>Suministro</span><strong id="supply">—</strong></div>
+        <div><span>Estado</span><strong id="sync-state">—</strong></div>
+      </div>
+    </section>
+
+    <section class="card network-card">
+      <div class="card-head">
+        <span>Red RGH</span>
+        <span class="badge" id="chain-badge">rghchain</span>
+      </div>
+      <p class="chain-desc" id="chain-desc">Cadena permissionada de 5 nodos.</p>
+      <ul class="peer-list" id="peer-list"></ul>
+      <div class="network-foot">
+        <span class="legend"><span class="dot small"></span> Nodo conectado</span>
+        <span id="protocol">—</span>
+      </div>
+    </section>
+
+    <section class="card send-card">
+      <div class="card-head"><span>Enviar RGH</span><span class="hint">Comisión 0</span></div>
+      <form id="send-form" autocomplete="off">
+        <label for="to">Dirección destino</label>
+        <input id="to" name="to" type="text" spellcheck="false" placeholder="Dirección de la otra wallet" required />
+        <div class="amount-row">
+          <div class="amount-field">
+            <label for="amount">Cantidad</label>
+            <input id="amount" name="amount" type="number" min="1" step="1" inputmode="numeric" placeholder="0" required />
+          </div>
+          <button type="button" class="btn ghost small" id="max-btn">Máximo</button>
+        </div>
+        <label for="comment">Comentario <span class="optional">(local, opcional)</span></label>
+        <input id="comment" name="comment" type="text" maxlength="200" placeholder="Motivo de la transferencia" />
+        <div class="confirm-box hidden" id="confirm-box">
+          <div class="confirm-line"><span>Enviar</span><strong id="confirm-amount">—</strong></div>
+          <div class="confirm-line"><span>A</span><code id="confirm-to">—</code></div>
+          <div class="confirm-line"><span>Saldo restante</span><strong id="confirm-rest">—</strong></div>
+          <div class="confirm-actions">
+            <button type="button" class="btn ghost small" id="cancel-send">Cancelar</button>
+            <button type="button" class="btn primary" id="confirm-send">Confirmar y enviar</button>
+          </div>
+        </div>
+        <button type="submit" class="btn primary wide" id="send-btn">Revisar envío</button>
+      </form>
+      <div class="result hidden" id="send-result">
+        <div class="result-title">Transferencia enviada</div>
+        <code id="result-txid">—</code>
+        <div class="result-meta" id="result-meta">—</div>
+      </div>
+    </section>
+
+    <section class="card activity-card">
+      <div class="card-head">
+        <span>Actividad</span>
+        <button class="icon-btn" id="refresh-btn" title="Actualizar" aria-label="Actualizar">↻</button>
+      </div>
+      <div class="activity-list" id="activity">
+        <div class="empty">Cargando movimientos…</div>
+      </div>
+    </section>
+
+    <section class="card tools-card">
+      <div class="card-head"><span>Herramientas de la wallet</span><span class="hint">Claves locales</span></div>
+      <div class="tools-grid">
+        <form class="tool" id="sign-form">
+          <h3>Firmar mensaje</h3>
+          <p>Demuestra el control de la clave privada sin mover fondos.</p>
+          <input id="sign-message" type="text" placeholder="Mensaje a firmar" required />
+          <button class="btn ghost small" type="submit">Firmar</button>
+          <textarea id="signature-out" rows="3" readonly placeholder="Firma Base64"></textarea>
+        </form>
+
+        <form class="tool" id="verify-form">
+          <h3>Verificar firma</h3>
+          <p>Comprueba que una firma corresponde a una dirección RGH.</p>
+          <input id="verify-address" type="text" placeholder="Dirección" required />
+          <input id="verify-message" type="text" placeholder="Mensaje" required />
+          <textarea id="verify-signature" rows="2" placeholder="Firma Base64" required></textarea>
+          <button class="btn ghost small" type="submit">Verificar</button>
+          <div class="verify-result" id="verify-result"></div>
+        </form>
+
+        <div class="tool">
+          <h3>Respaldo del wallet</h3>
+          <p>Descarga una copia del <code>wallet.dat</code>. Contiene las claves: guárdala cifrada y fuera del equipo.</p>
+          <input id="backup-token" type="password" placeholder="Token de respaldo" autocomplete="off" />
+          <button class="btn ghost small" id="backup-btn" type="button">Descargar respaldo</button>
+          <div class="backup-result" id="backup-result"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>RGH Wallet 1.0.0 · MultiChain 2.3.3 Community</span>
+    <span id="last-update">—</span>
+  </footer>
+
+  <div class="toast hidden" id="toast" role="status"></div>
+
+  <div class="modal hidden" id="qr-modal" role="dialog" aria-modal="true" aria-label="Dirección para recibir">
+    <div class="modal-card">
+      <button class="icon-btn modal-close" id="qr-close" aria-label="Cerrar">✕</button>
+      <h2>Recibir RGH</h2>
+      <p class="muted">Comparte esta dirección para recibir el activo RGH.</p>
+      <div class="qr-wrap"><img id="qr-image" alt="Código QR de la dirección" /></div>
+      <code class="qr-address" id="qr-address">—</code>
+      <button class="btn primary wide" id="qr-copy">Copiar dirección</button>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

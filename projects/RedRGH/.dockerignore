@@ -1,0 +1,15 @@
+.git
+.scratch
+runtime
+evidence
+docs/*.docx
+docs/*.pdf
+infra/image/*.tar.gz
+**/__pycache__
+**/*.pyc
+.DS_Store
+.chrome
+docs/.pylibs
+
+infra/.env
+.venv
