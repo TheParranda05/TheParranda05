@@ -1,99 +1,83 @@
-# Hola, soy Johan Nicolás Parra Chavarro
+# Johan Nicolás Parra Chavarro
 
-Soy de Bogotá, Colombia, y estudio Ingeniería de Sistemas en UNIMINUTO. Estoy en sexto semestre, próximo a iniciar séptimo. En este perfil comparto mis proyectos de clase y personales, junto con el código, las pruebas y las cosas que voy aprendiendo.
+**Desarrollo web y móvil · React · Node.js · Python**
 
-**Español nativo · Inglés B2**
+Estudiante de Ingeniería de Sistemas en UNIMINUTO, Bogotá. Desarrollo aplicaciones para gestionar reservas, coordinar eventos y consultar transacciones. Trabajo con interfaces web, APIs y bases de datos, con énfasis en separar las reglas de negocio y documentar cómo ejecutar y comprobar cada proyecto.
 
-## Un poco sobre mí
+[LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/) · [PaintOps](https://github.com/TheParranda05/PaintOps) · [Red RGH](projects/RedRGH)
 
-Mi formación empezó con un técnico en Asistencia Administrativa del SENA y hoy la estoy complementando con la ingeniería. También he trabajado en atención al cliente, logística e inventarios. Esa parte de mi experiencia se conecta con los proyectos que desarrollo: organizar reservas, llevar una agenda y facilitar la consulta de información.
+## Proyectos destacados
 
-Todavía estoy construyendo mi experiencia en tecnología. He trabajado con aplicaciones web y móviles, bases de datos y una red blockchain de laboratorio. Aquí puedes ver tanto proyectos con código disponible como trabajos cuya presentación ya está publicada y cuyo código aún está pendiente.
+### [PaintOps — Gestión de reservas de paintball](https://github.com/TheParranda05/PaintOps)
 
-## Lo que he construido
+Aplicación web con configuración para Android que reúne usuarios, equipos, partidas y reservas de campos.
 
-### [PaintOps](https://github.com/TheParranda05/PaintOps)
+- **Funcionalidad:** registro e inicio de sesión, disponibilidad de campos, cancelaciones y reprogramación de reservas.
+- **Diseño técnico:** backend separado en rutas, servicios y repositorios; inyección de dependencias para probar las reglas de reservas y el comportamiento de las notificaciones.
+- **Material disponible:** código fuente, configuración de entorno, instrucciones de ejecución y pruebas unitarias.
 
-Una aplicación para organizar equipos, partidas y reservas de paintball. Tiene una interfaz web con React, una API con Express, datos en MySQL y configuración de Capacitor para Android.
+**React · JavaScript · Express · MySQL · Capacitor · Vite**
 
-Este proyecto reúne varias partes de una aplicación: registro de usuarios, sesiones, disponibilidad de campos y reglas para cancelar o reprogramar reservas. Incluye pruebas de esas reglas y del comportamiento de las notificaciones.
+[Ver código y ejecución](https://github.com/TheParranda05/PaintOps#cómo-ejecutarlo) · [Arquitectura](https://github.com/TheParranda05/PaintOps/blob/main/documentacion/SOLID.md)
 
-### [CantantesApp](https://github.com/TheParranda05/CantantesApp)
+### [Red RGH — Red privada y wallets con MultiChain](projects/RedRGH)
 
-Una agenda compartida para artistas y organizadores. El equipo organizador añade eventos y los artistas consultan sus próximos compromisos desde la aplicación móvil.
+Laboratorio de blockchain con cinco nodos y dos wallets para consultar saldos, transferir un activo y revisar movimientos confirmados.
 
-Por ahora está publicada la presentación del proyecto. El código y los instaladores siguen pendientes de revisión antes de compartirlos.
+- **Funcionalidad:** transferencias con revisión de dirección y cantidad, historial de movimientos, códigos QR y firma de mensajes.
+- **Diseño técnico:** interfaz web, API con FastAPI, comunicación JSON-RPC y servicios ejecutados con Docker Compose.
+- **Material disponible:** código, capturas, topología, comandos de demostración y pruebas de la API y la interfaz.
 
-### [Red RGH](https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH)
+**Python · FastAPI · JavaScript · MultiChain · Docker Compose**
 
-Un proyecto académico para explorar una blockchain privada con MultiChain: cinco nodos, dos wallets y transferencias de un activo llamado RGH. Incluye interfaz web, API en Python y una herramienta de terminal.
+[Ver documentación y capturas](projects/RedRGH) · [Validación](projects/RedRGH/docs/VALIDACION.md) · [Alcance y seguridad](projects/RedRGH/SECURITY.md)
 
-Lo desarrollé con apoyo de IA. El repositorio incluye instrucciones, pruebas y los límites del laboratorio, para distinguir lo que hace de lo que todavía necesitaría para un uso fuera del entorno local.
+Proyecto académico para ejecución local, desarrollado con asistencia de IA. Su documentación recoge las condiciones y los límites del entorno.
 
-## Con qué he trabajado
+### [CantantesApp — Agenda para artistas y organizadores](https://github.com/TheParranda05/CantantesApp)
 
-| Área | Tecnologías |
+Proyecto de aplicación móvil para centralizar la programación de eventos. El equipo organizador registra los compromisos y los artistas consultan su agenda.
+
+**Estado público:** presentación del proyecto disponible. El código fuente y los instaladores están pendientes de publicación.
+
+## Tecnologías
+
+| Área | Tecnologías utilizadas |
 | --- | --- |
-| Interfaces web | React, JavaScript, HTML y CSS |
-| Backend y datos | Node.js, Express y MySQL |
-| Aplicaciones móviles | Capacitor y Android |
-| Otros proyectos y formación | Python, FastAPI, MultiChain y C++ |
+| Frontend | React, JavaScript, HTML, CSS, Vite |
+| Backend | Node.js, Express, Python, FastAPI |
+| Datos | MySQL |
+| Móvil | Capacitor, Android |
+| Infraestructura y otros entornos | Docker Compose, MultiChain |
+| Formación adicional | C++ |
 
-Estas herramientas reflejan lo que aparece en mis proyectos y estudios. Mi experiencia en desarrollo es académica y personal; todavía no he ocupado un cargo formal como desarrollador.
-
-## Mi siguiente paso
-
-Busco una primera oportunidad en desarrollo junior, pruebas de software o soporte técnico. Me interesan las tareas de construir aplicaciones, encontrar y corregir errores, y ayudar a resolver problemas técnicos.
-
-Quiero seguir aprendiendo con un equipo y aportar lo que ya he practicado en mis proyectos. Estoy abierto a oportunidades en Bogotá y remotas, con un horario compatible con mis estudios.
-
-## Formación
+## Formación y trayectoria
 
 - **Ingeniería de Sistemas — UNIMINUTO:** en curso.
 - **Técnico en Asistencia Administrativa — SENA:** finalizado en 2023.
-- **C++ I y II — SENA:** cursos de 40 horas cada uno, 2025.
+- **C++ I y II — SENA:** 80 horas de formación, 2025.
+- Experiencia en atención al cliente, logística e inventarios.
+- Español nativo e inglés B2.
 
-## Hablemos
+## Contacto
 
-Si quieres conocer más de mis proyectos o contactarme por una oportunidad laboral, puedes escribirme por [LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/).
+Busco oportunidades de desarrollo junior, pruebas de software o soporte técnico, en Bogotá o de forma remota, compatibles con mis estudios.
 
----
+[Contactar por LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/)
 
 <details>
-<summary><strong>About me — English</strong></summary>
+<summary>English overview</summary>
 
-## Hi, I'm Johan Nicolás Parra Chavarro
+### Johan Nicolás Parra Chavarro
 
-I'm from Bogotá, Colombia, and I'm studying Systems Engineering at UNIMINUTO. I'm in my sixth semester, approaching my seventh. This profile brings together my academic and personal projects, their code, tests and what I'm learning along the way.
+Systems Engineering student at UNIMINUTO, based in Bogotá, Colombia. My academic and personal projects cover web and mobile applications, APIs, databases and a local blockchain network.
 
-**Native Spanish · English B2**
+- **[PaintOps](https://github.com/TheParranda05/PaintOps):** paintball reservation management with React, Express, MySQL and Capacitor. Includes source code, setup instructions, architecture notes and unit tests for reservation rules and notifications.
+- **[Red RGH](projects/RedRGH):** a private MultiChain lab with five nodes and two wallets, a FastAPI backend and Docker Compose. Includes screenshots, tests and documented limitations. Developed with AI assistance for local academic use.
+- **[CantantesApp](https://github.com/TheParranda05/CantantesApp):** a mobile scheduling project for artists and organizers. The project presentation is public; source code and installers are pending publication.
 
-### My background
+Seeking junior development, software testing or technical support opportunities in Bogotá or remotely, compatible with my studies. Native Spanish and B2 English.
 
-Before studying engineering, I completed an Administrative Assistance technical program at SENA. I also have experience in customer service, logistics and inventory. That background connects with the projects I build: managing reservations, organizing schedules and making information easier to access.
-
-I'm still building my experience in technology. My projects cover web and mobile applications, databases and a local blockchain network.
-
-### Projects
-
-- **[PaintOps](https://github.com/TheParranda05/PaintOps):** a web and Android project for paintball teams, matches and field reservations. It uses React, Express, MySQL and Capacitor, with tests for reservation rules and notification behavior.
-- **[CantantesApp](https://github.com/TheParranda05/CantantesApp):** a shared mobile agenda where organizers add events and artists check their upcoming schedule. The project presentation is public; source code and installers are not yet published.
-- **[Red RGH](https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH):** an academic MultiChain network with five nodes, two wallets and RGH transfers. It includes a web interface, a Python API and a CLI. It was developed with AI assistance and is intended for local learning.
-
-### Technologies and education
-
-I've used React, JavaScript, HTML, CSS, Node.js, Express, MySQL and Capacitor in my projects. My other work and studies include Python, FastAPI, MultiChain and C++.
-
-- Systems Engineering at UNIMINUTO — in progress.
-- Administrative Assistance Technician at SENA — completed in 2023.
-- SENA C++ I and II courses — 40 hours each, 2025.
-
-### What I'm looking for
-
-My programming experience comes from academic and personal projects. I'm looking for my first formal opportunity in junior development, software testing or technical support.
-
-I'm interested in building applications, investigating bugs and helping solve technical problems. I'm open to roles in Bogotá and remote opportunities, with a schedule compatible with my university studies.
-
-You can reach me on [LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/).
+[Contact on LinkedIn](https://www.linkedin.com/in/johan-nicol%C3%A1s-parra-chavarro-474a43147/)
 
 </details>
