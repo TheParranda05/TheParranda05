@@ -1,4 +1,4 @@
-# Johan Nicolás Parra Chavarro
+# Johan Nicolas Parra Chavarro
 
 **Desarrollo web y móvil · React · Node.js · Python**
 
