@@ -14,13 +14,15 @@ Antes de programar pasé por atención al cliente, inventarios, logística y con
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <a href="https://github.com/TheParranda05/PaintOps"><img src="assets/proyectos/paintops.png" width="100%" alt="Portada de PaintOps con el panel real de la aplicación y una captura móvil."></a>
 <h3><a href="https://github.com/TheParranda05/PaintOps">PaintOps ↗</a></h3>
 <p><strong>Reservas de paintball, sin enredos.</strong> Lo armé de punta a punta: React en la interfaz, Express y MySQL en el backend, y la misma interfaz empaquetada para Android con Capacitor. Gestiona equipos, partidas, cupos, cancelaciones y reprogramaciones. Las reglas de negocio viven separadas de las rutas y tienen pruebas unitarias.</p>
 <p><sub><code>React</code> <code>Express</code> <code>MySQL</code> <code>Capacitor</code></sub></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="100%" valign="top">
 <a href="https://github.com/TheParranda05/prueba-qa-nicolas"><img src="assets/proyectos/qa.png" width="100%" alt="Portada de pruebas automatizadas: catálogo, detalle y carrito de la app de prueba. 20 checks en verde."></a>
 <h3><a href="https://github.com/TheParranda05/prueba-qa-nicolas">Pruebas QA · Android, API y Kafka ↗</a></h3>
 <p><strong>Pruebas que encontraron un bug de verdad.</strong> Automatización con Pytest para una app Android (Appium), una API REST (Requests + JSON Schema) y eventos Kafka. Al elegir azul, la foto de la mochila seguía negra: lo documenté, corregí la app y le añadí una prueba de regresión. 20 comprobaciones aprobadas en dos corridas.</p>
@@ -28,13 +30,15 @@ Antes de programar pasé por atención al cliente, inventarios, logística y con
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <a href="https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH"><img src="assets/proyectos/redrgh.png" width="100%" alt="Portada de Red RGH con la wallet Alice, la topología de la red y sus cifras."></a>
 <h3><a href="https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH">Red RGH ↗</a></h3>
 <p><strong>Blockchain para mirarla por dentro.</strong> Una red privada MultiChain con cinco nodos y dos wallets (Alice y Bob). Emite el activo RGH, permite transferirlo y revisar saldos e historial desde una interfaz propia; la API es FastAPI y todo corre con Docker Compose. 24 pruebas documentadas. Proyecto académico con apoyo de IA.</p>
 <p><sub><code>Python</code> <code>FastAPI</code> <code>MultiChain</code> <code>Docker Compose</code></sub> &nbsp;·&nbsp; <a href="https://github.com/TheParranda05/TheParranda05/blob/main/projects/RedRGH/docs/VALIDACION.md">Validación ↗</a></p>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="100%" valign="top">
 <a href="https://github.com/TheParranda05/CantantesApp"><img src="assets/proyectos/cantantes.png" width="100%" alt="Portada de CantantesApp con la agenda y el inicio de sesión de la app móvil."></a>
 <h3><a href="https://github.com/TheParranda05/CantantesApp">CantantesApp ↗</a></h3>
 <p><strong>La agenda de artistas y organizadores, en el bolsillo.</strong> App móvil hecha en Flutter: los organizadores registran eventos y cada artista consulta sus próximas fechas. Tiene modo oscuro, calendario y creación de eventos. Por ahora están públicas la presentación y estas capturas de la app; el código sigue en revisión antes de salir.</p>
