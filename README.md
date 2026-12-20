@@ -24,7 +24,7 @@ Antes de programar pasé por atención al cliente, inventarios, logística y con
 <tr>
 <td width="100%" valign="top">
 <a href="https://github.com/TheParranda05/prueba-qa-nicolas"><img src="assets/proyectos/qa.png" width="100%" alt="Portada de pruebas automatizadas: catálogo, detalle y carrito de la app de prueba. 20 checks en verde."></a>
-<h3><a href="https://github.com/TheParranda05/prueba-qa-nicolas">Pruebas QA · Android, API y Kafka ↗</a></h3>
+<h3><a href="https://github.com/TheParranda05/prueba-qa-nicolas">Pruebas QA ↗</a></h3>
 <p><strong>Pruebas que encontraron un bug de verdad.</strong> Automatización con Pytest para una app Android (Appium), una API REST (Requests + JSON Schema) y eventos Kafka. Al elegir azul, la foto de la mochila seguía negra: lo documenté, corregí la app y le añadí una prueba de regresión. 20 comprobaciones aprobadas en dos corridas.</p>
 <p><sub><code>Python</code> <code>Pytest</code> <code>Appium</code> <code>Requests</code> <code>Kafka</code></sub></p>
 </td>
@@ -33,8 +33,8 @@ Antes de programar pasé por atención al cliente, inventarios, logística y con
 <td width="100%" valign="top">
 <a href="https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH"><img src="assets/proyectos/redrgh.png" width="100%" alt="Portada de Red RGH con la wallet Alice, la topología de la red y sus cifras."></a>
 <h3><a href="https://github.com/TheParranda05/TheParranda05/tree/main/projects/RedRGH">Red RGH ↗</a></h3>
-<p><strong>Blockchain para mirarla por dentro.</strong> Una red privada MultiChain con cinco nodos y dos wallets (Alice y Bob). Emite el activo RGH, permite transferirlo y revisar saldos e historial desde una interfaz propia; la API es FastAPI y todo corre con Docker Compose. 24 pruebas documentadas. Proyecto académico con apoyo de IA.</p>
-<p><sub><code>Python</code> <code>FastAPI</code> <code>MultiChain</code> <code>Docker Compose</code></sub> &nbsp;·&nbsp; <a href="https://github.com/TheParranda05/TheParranda05/blob/main/projects/RedRGH/docs/VALIDACION.md">Validación ↗</a></p>
+<p><strong>Blockchain para mirarla por dentro.</strong> Una red privada MultiChain con cinco nodos y dos wallets (Alice y Bob). Emite el activo RGH, permite transferirlo y revisar saldos e historial desde una interfaz propia; la API es FastAPI y todo corre con Docker Compose. 24 pruebas documentadas; proyecto académico con apoyo de IA. <a href="https://github.com/TheParranda05/TheParranda05/blob/main/projects/RedRGH/docs/VALIDACION.md">Ver validación ↗</a></p>
+<p><sub><code>Python</code> <code>FastAPI</code> <code>MultiChain</code> <code>Docker Compose</code></sub></p>
 </td>
 </tr>
 <tr>
@@ -99,3 +99,5 @@ I'm looking for my first junior role in software development, QA or IT support (
 </details>
 
 <sub>Hecho a mano con HTML, CSS y varias horas de ensayo y error. Cero plantillas de README. · Última actualización: diciembre de 2026.</sub>
+
+<!-- Si llegaste hasta acá leyendo el código fuente: hola. Este perfil está hecho a mano; si algo no carga o quieres charlar de algún proyecto, escríbeme. -->
