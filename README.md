@@ -8,7 +8,7 @@ En esa época no sabía qué era una API. Hoy estudio **Ingeniería de Sistemas*
 
 Antes de programar pasé por atención al cliente, inventarios, logística y control de accesos. Aprendí a ordenar, escuchar y resolver con lo que hay. Hoy aplico lo mismo al código: primero entiendo el problema, después escribo; documento lo que decido; y dejo pruebas para que la solución no se caiga al primer cambio.
 
-<a href="#lo-que-he-armado"><strong>Lo que he armado</strong></a> ↓ &nbsp;·&nbsp; <a href="#en-el-taller"><strong>En el taller</strong></a> ↓ &nbsp;·&nbsp; <a href="#hablemos"><strong>Hablemos</strong></a> ↓
+<a href="#user-content-lo-que-he-armado"><strong>Lo que he armado</strong></a> ↓ &nbsp;·&nbsp; <a href="#user-content-en-el-taller"><strong>En el taller</strong></a> ↓ &nbsp;·&nbsp; <a href="#user-content-hablemos"><strong>Hablemos</strong></a> ↓
 
 ## Lo que he armado
 
